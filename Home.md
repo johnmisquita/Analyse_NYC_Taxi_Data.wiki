@@ -8,5 +8,7 @@ To analyse the NYC_Taxi_data a whole bunch of plots were made these are in the g
 4)Distribution of Drop off points for Short Duration Journeys
 ![dropoff_short](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/graphs/maps/short_duration_dropoff_points.png)
 <h2>Using the GUI</h2>
+
 ![gui](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/gui.png)
+
 to use the GUI adjust the parameters as to how you would like to plot the data, then click on update on the left hand side and then click on generate plot
