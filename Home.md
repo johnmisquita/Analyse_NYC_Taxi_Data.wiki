@@ -5,4 +5,5 @@ To analyse the NYC_Taxi_data a whole bunch of plots were made these are in the g
  ![combined_dropoff_locations](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/graphs/maps/combine_drop_off_heat_map.png)
 3)Distribution of pickup points for Short Duration Journeys
 ![short_pick_up_points](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/graphs/maps/short_pickup_points.png)
-4)Distribution of pickup points for Intermediate Duration Journeys
+4)Distribution of Drop off points for Short Duration Journeys
+![dropoff_short](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/graphs/maps/short_duration_dropoff_points.png)
