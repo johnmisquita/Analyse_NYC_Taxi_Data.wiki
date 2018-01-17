@@ -1,0 +1,4 @@
+To analyse the NYC_Taxi_data a whole bunch of plots were made these are in the graphs folder, a few of them are displayed below
+1) combined heat map of Pick up points for trip duration Green:Short < 397 mins, Blue::Intermediate 398 - 1075 mins, Yellow:long > 1075 mins
+![combined_pick_up_heat_map](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/graphs/maps/combine_pickup_heatmap.png)
+ 
