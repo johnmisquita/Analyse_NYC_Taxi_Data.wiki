@@ -11,4 +11,4 @@ To analyse the NYC_Taxi_data a whole bunch of plots were made these are in the g
 
 ![gui](https://github.com/johnmisquita/Analyse_NYC_Taxi_Data/blob/master/gui.png)
 
-to use the GUI adjust the parameters as to how you would like to plot the data, then click on update on the left hand side and then click on generate plot
+to use the GUI adjust the parameters as to how you would like to plot the data, then click on update on the left-hand side and then click on generate plot
